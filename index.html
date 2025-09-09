@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Editor page</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link
+      rel="stylesheet"
+      data-name="vs/editor/editor.main"
+      href="https://microsoft.github.io/monaco-editor/node_modules/monaco-editor/min/vs/editor/editor.main.css"
+    />
+    <link rel="stylesheet" href="editor.css" />
+  </head>
+  <body>
+    <div
+      id="editor"
+      style="width: 800px; height: 600px; border: 1px solid #6cf"
+    ></div>
+    <script>
+      var require = {
+        paths: {
+          vs: 'https://microsoft.github.io/monaco-editor/node_modules/monaco-editor/min/vs',
+        },
+      };
+    </script>
+    <script src="https://microsoft.github.io/monaco-editor/node_modules/monaco-editor/min/vs/loader.js"></script>
+    <script src="https://microsoft.github.io/monaco-editor/node_modules/monaco-editor/min/vs/editor/editor.main.nls.js"></script>
+    <script src="https://microsoft.github.io/monaco-editor/node_modules/monaco-editor/min/vs/editor/editor.main.js"></script>
+    <script src="https://microsoft.github.io/monaco-editor/node_modules/monaco-editor/min/vs/basic-languages/javascript/javascript.js"></script>
+    <script type="module" src="editor.js"></script>
+  </body>
+</html>

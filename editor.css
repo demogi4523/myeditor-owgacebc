@@ -1,0 +1,29 @@
+::highlight(role) {
+  text-decoration: underline double #6cf;
+}
+::highlight(伏) {
+  color: #c18401;
+}
+::highlight(收) {
+  color: #50a14f;
+}
+::highlight(comment) {
+  color: #a0a1a7;
+  font-style: italic;
+}
+::highlight(number),
+::highlight(selector-class) {
+  color: #986801;
+}
+::highlight(attr) {
+  color: #986801;
+}
+::highlight(string) {
+  color: #50a14f;
+}
+::highlight(selector-pseudo) {
+  color: #986801;
+}
+::highlight(keyword) {
+  color: #a626a4;
+}
